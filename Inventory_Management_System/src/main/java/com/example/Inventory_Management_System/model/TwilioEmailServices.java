@@ -20,7 +20,7 @@ public class TwilioEmailServices {
             simpleMailMessage.setTo(to);
             simpleMailMessage.setSubject(subject);
             simpleMailMessage.setText(text);
-         javaMailSender.send(simpleMailMessage);
+         javaMailSender.send(simpleMailMessage);  //javaMailSender = interface Spring Boot mail server configuration with connect
         }
         catch (Exception e){
             System.out.println(e.getMessage());

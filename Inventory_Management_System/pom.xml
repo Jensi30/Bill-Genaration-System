@@ -23,7 +23,7 @@
 	<scm>
 		<connection/>
 		<developerConnection/>
-		<tag/>
+		<tag/>java -jar D:\bfg-1.15.0.jar --delete-files application.properties
 		<url/>
 	</scm>
 	<properties>

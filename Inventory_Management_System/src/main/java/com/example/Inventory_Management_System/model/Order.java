@@ -9,7 +9,6 @@ import javax.print.attribute.standard.MediaSize;
 import java.util.List;
 
 @Entity
-
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -28,8 +27,6 @@ public class Order {
     @ManyToOne
     @JoinColumn(name = "product_id")
     private Product product;
-
-
 
     @ManyToOne
     @JoinColumn(name = "customer_id")
